@@ -1,0 +1,13 @@
+10. SELECT * FROM users;
+
+11. SELECT * FROM users WHERE name;
+
+12. SELECT * FROM users WHERE age = "<25";
+
+13. SELECT * FROM users WHERE city = "Paris";
+
+14. SELECT * FROM users WHERE name = "%Mar%" AND SELECT * FROM users WHERE firstname = "%Mar";
+
+15. SELECT * FROM users WHERE city = "Marseille" OR "Lille" AND WHERE age = "%18% %19% %20% %21% %22% %23% %24% %25% %26% %27% %28% %29% %30%";
+
+16. SELECT * FROM users WHERE age = "du plus grand au plus petit";

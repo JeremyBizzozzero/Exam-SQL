@@ -1,0 +1,18 @@
+17. SELECT * FROM orders;
+
+18. SELECT * FROM orders WHERE amount = "<100";
+
+19. SELECT * FROM clients WHERE name = "" AND SELECT * FROM orders WHERE id = "";
+
+20. SELECT * FROM orders WHERE client_id = "";
+
+21. SELECT * FROM orders WHERE amount = ""; 
+Tu calcules avec ta calculatrice 😎
+
+
+22. SELECT * FROM orders WHERE amount = ""; 
+Tu fait la moyenne avec ta calculatrice 😎
+
+
+23. SELECT * FROM orders WHERE client_id = ""; 
+Je pense qu'avec cette commande tu focus le client que tu veux et tu vois toutes ses commandes 🤷‍♂️

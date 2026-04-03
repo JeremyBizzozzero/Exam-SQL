@@ -1,0 +1,21 @@
+1. SHOW TABLE
+
+2. SELECT pour sélectionner
+
+3. SELECT * : permet de sélectionner toutes les colonnes * = all
+   SELECT colonne : permet de cibler une colonne précise 
+
+4. * 🤷‍♂️
+
+5. FROM 
+
+6. WHERE
+   Exemple : SELECT * FROM users WHERE name;
+
+7. AND sers à ajouter une nouvelle commande
+   OR sers à ajouter une nouvelle commande si la première n'a rien donné
+
+8. COUNT 🤷‍♂️
+
+9. DROP permets de balancer la table 
+   DELETE permets de supprimer la table
